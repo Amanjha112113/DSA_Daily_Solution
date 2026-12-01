@@ -209,6 +209,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -264,6 +265,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | [0335-self-crossing](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/0335-self-crossing) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1201-ugly-number-iii) |
 | [1486-xor-operation-in-an-array](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1486-xor-operation-in-an-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -436,6 +438,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3881-direction-assignments-with-exactly-k-visible-people](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3881-direction-assignments-with-exactly-k-visible-people) |
 ## Monotonic Stack
@@ -518,6 +521,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1201-ugly-number-iii) |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 ## Enumeration
 |  |
@@ -588,4 +592,20 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
