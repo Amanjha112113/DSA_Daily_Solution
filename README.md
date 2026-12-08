@@ -126,6 +126,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | [2089-find-target-indices-after-sorting-array](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2256-minimum-average-difference](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -425,6 +426,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | [1480-running-sum-of-1d-array](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3364-minimum-positive-sum-subarray) |
 ## Design
 |  |
