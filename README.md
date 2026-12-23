@@ -264,6 +264,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
+| [2262-total-appeal-of-a-string](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2784-check-if-array-is-good) |
@@ -353,6 +354,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -421,6 +423,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
