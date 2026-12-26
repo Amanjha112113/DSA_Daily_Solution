@@ -160,6 +160,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3903-smallest-stable-index-i](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3903-smallest-stable-index-i) |
@@ -194,6 +195,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Greedy
 |  |
@@ -275,6 +277,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3934-smallest-unique-subarray) |
 ## Math
 |  |
@@ -505,6 +508,7 @@ This repository is a daily log of my commitment to solving problems on [LeetCode
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3498-reverse-degree-of-a-string](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Amanjha112113/DSA_Daily_Solution/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
